@@ -1,6 +1,6 @@
-# Watson ML Research Agent
+# Your Agent
 
-A comprehensive research agent powered by IBM Watson ML with multiple backend implementations and a modern React frontend.
+A personal research agent powered by IBM Watson ML with multiple backend implementations and a modern React frontend.
 
 ## Features
 
